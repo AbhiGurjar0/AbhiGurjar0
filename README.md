@@ -4,10 +4,7 @@
 
 ## 🚀 About Me
 
-- 🎓 I'm currently a final-year B.Tech student.
 - 👨‍💻 Passionate about solving real-world problems using tech.
-- 🔍 Actively learning **Backend Development** (Next.js,FastApi).
-
 
 ---
 ## 💻 Tech Stack
