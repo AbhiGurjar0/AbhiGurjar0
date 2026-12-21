@@ -2,10 +2,6 @@
 
 **Portfolio** : https://portfolio-yz2q.onrender.com
 
-## 🚀 About Me
-
-- 👨‍💻 Passionate about solving real-world problems using tech.
-
 ---
 ## 💻 Tech Stack
 
